@@ -61,11 +61,16 @@ Leciałem wedle praktyk poznanych na starcie w robocie, nie zgłaszam się jedna
 - `cypress/support/interfaces.ts` - interfejsy TypeScript
 - `cypress/support/commands.ts` - customowe komendy
 
-## Komendy Wojewódzkie
+## Komendy Wojewódzkie 
+
+> (pewnie chodzi o cypressa, ale tutaj są jeszcze pnpmowe just in case)
 
 - `pnpm cy:open` - uruchomienie Cypress GUI
 - `pnpm cy:run` - run headless (w tle)
 - `pnpm cy:run:headed` - run z GUI i przeglądarką widoczną dla oczu :)
+
+> Cypressowe w pliku: `cypress\support\commands.ts`
+
 
 ## Opis scenariuszy
 
